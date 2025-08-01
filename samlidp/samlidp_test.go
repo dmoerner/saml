@@ -18,8 +18,8 @@ import (
 
 	"github.com/golang-jwt/jwt/v4"
 
-	"github.com/crewjam/saml"
-	"github.com/crewjam/saml/logger"
+	"github.com/dmoerner/saml"
+	"github.com/dmoerner/saml/logger"
 )
 
 type testRandomReader struct {

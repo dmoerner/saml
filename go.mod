@@ -1,4 +1,4 @@
-module github.com/crewjam/saml
+module github.com/dmoerner/saml
 
 go 1.24.4
 

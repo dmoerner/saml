@@ -3,7 +3,7 @@ package samlsp
 import (
 	"io"
 
-	"github.com/crewjam/saml"
+	"github.com/dmoerner/saml"
 )
 
 func randomBytes(n int) []byte {

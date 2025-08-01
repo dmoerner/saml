@@ -12,9 +12,9 @@ import (
 	"github.com/crewjam/httperr"
 	xrv "github.com/mattermost/xml-roundtrip-validator"
 
-	"github.com/crewjam/saml/logger"
+	"github.com/dmoerner/saml/logger"
 
-	"github.com/crewjam/saml"
+	"github.com/dmoerner/saml"
 )
 
 // ParseMetadata parses arbitrary SAML IDP metadata.
